@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane xmlns="http://javafx.com/javafx/17"
+         xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="co.edu.uniquindio.poo.veterinaria1.viewcontroller.MainViewController">
+
+    <tabs>
+        <!-- ========== Propietario ========== -->
+        <Tab text="Propietario">
+            <ScrollPane fitToWidth="true">
+                <content>
+                    <VBox spacing="10">
+                        <padding>
+                            <Insets top="15" right="15" bottom="15" left="15"/>
+                        </padding>
+
+                        <GridPane hgap="10" vgap="8">
+                            <columnConstraints>
+                                <ColumnConstraints percentWidth="25"/>
+                                <ColumnConstraints percentWidth="75"/>
+                            </columnConstraints>
+
+                            <Label text="Nombre:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtPropNombre" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                            <Label text="Apellido:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtPropApellido" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                            <Label text="Teléfono:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtPropTel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                            <Label text="Correo:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtPropCorreo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                            <Label text="Documento:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtPropDoc" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                            <Label text="Dirección:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtPropDir" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                        </GridPane>
+
+                        <Button text="Guardar propietario" onAction="#onGuardarPropietario" fx:id="btnGuardarProp"/>
+                    </VBox>
+                </content>
+            </ScrollPane>
+        </Tab>
+
+        <!-- ========== Veterinario ========== -->
+        <Tab text="Veterinario">
+            <ScrollPane fitToWidth="true">
+                <content>
+                    <VBox spacing="10">
+                        <padding>
+                            <Insets top="15" right="15" bottom="15" left="15"/>
+                        </padding>
+
+                        <GridPane hgap="10" vgap="8">
+                            <columnConstraints>
+                                <ColumnConstraints percentWidth="25"/>
+                                <ColumnConstraints percentWidth="75"/>
+                            </columnConstraints>
+
+                            <Label text="Nombre:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtVetNombre" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                            <Label text="Apellido:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtVetApellido" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                            <Label text="Teléfono:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtVetTel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                            <Label text="Correo:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtVetCorreo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                            <Label text="Licencia:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtVetLic" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                            <Label text="Especialidad:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                            <ChoiceBox fx:id="cbVetEsp" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                        </GridPane>
+
+                        <Button text="Guardar veterinario" onAction="#onGuardarVeterinario" fx:id="btnGuardarVet"/>
+                    </VBox>
+                </content>
+            </ScrollPane>
+        </Tab>
+
+        <!-- ========== Mascota ========== -->
+        <Tab text="Mascota">
+            <ScrollPane fitToWidth="true">
+                <content>
+                    <VBox spacing="10">
+                        <padding>
+                            <Insets top="15" right="15" bottom="15" left="15"/>
+                        </padding>
+
+                        <GridPane hgap="10" vgap="8">
+                            <columnConstraints>
+                                <ColumnConstraints percentWidth="25"/>
+                                <ColumnConstraints percentWidth="75"/>
+                            </columnConstraints>
+
+                            <Label text="Nombre:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtMascNombre" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                            <Label text="Especie:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                            <ChoiceBox fx:id="cbMascEspecie" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                            <Label text="Raza:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtMascRaza" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                            <Label text="Edad (años):" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtMascEdad" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                            <Label text="ID Veterinaria:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtMascIdVet" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                            <Label text="Doc. Propietario:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                            <TextField fx:id="txtMascIdProp" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                        </GridPane>
+
+                        <Button text="Guardar mascota" onAction="#onGuardarMascota" fx:id="btnGuardarMasc"/>
+                    </VBox>
+                </content>
+            </ScrollPane>
+        </Tab>
+
+        <!-- ========== Agenda ========== -->
+        <Tab text="Agenda">
+            <ScrollPane fitToWidth="true">
+                <content>
+                    <VBox spacing="15">
+                        <padding>
+                            <Insets top="15" right="15" bottom="15" left="15"/>
+                        </padding>
+
+                        <TitledPane text="Agendar consulta" expanded="true">
+                            <content>
+                                <VBox spacing="8">
+                                    <padding>
+                                        <Insets top="10" right="10" bottom="10" left="10"/>
+                                    </padding>
+
+                                    <GridPane hgap="10" vgap="8">
+                                        <columnConstraints>
+                                            <ColumnConstraints percentWidth="25"/>
+                                            <ColumnConstraints percentWidth="75"/>
+                                        </columnConstraints>
+
+                                        <Label text="Fecha:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                                        <DatePicker fx:id="dpFecha" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                                        <Label text="Hora (HH:mm):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtHora" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                                        <Label text="ID Mascota Vet:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtIdMascotaAgendar" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                                        <Label text="Lic. Veterinario:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtLicVetAgendar" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                                        <Label text="Motivo:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtMotivo" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                                    </GridPane>
+
+                                    <Button text="Agendar" onAction="#onAgendarConsulta" fx:id="btnAgendar"/>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <TitledPane text="Citas de hoy (selecciona una para registrar atención)" expanded="true">
+                            <content>
+                                <VBox spacing="8">
+                                    <padding>
+                                        <Insets top="10" right="10" bottom="10" left="10"/>
+                                    </padding>
+
+                                    <ListView fx:id="listCitasDia" prefHeight="180"/>
+
+                                    <GridPane hgap="10" vgap="8">
+                                        <columnConstraints>
+                                            <ColumnConstraints percentWidth="25"/>
+                                            <ColumnConstraints percentWidth="75"/>
+                                        </columnConstraints>
+
+                                        <Label text="Diagnóstico:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtDiag" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                                        <Label text="Medicamento:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtMed" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                                        <Label text="Cantidad:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtCant" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                                        <Label text="Dosis:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                                        <TextField fx:id="txtDosis" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                                    </GridPane>
+
+                                    <Button text="Registrar atención" onAction="#onRegistrarAtencion" fx:id="btnRegistrarAtencion"/>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+                    </VBox>
+                </content>
+            </ScrollPane>
+        </Tab>
+
+        <!-- ========== Historial ========== -->
+        <Tab text="Historial">
+            <VBox spacing="10">
+                <padding>
+                    <Insets top="15" right="15" bottom="15" left="15"/>
+                </padding>
+
+                <HBox spacing="10">
+                    <Label text="ID Veterinaria de la mascota:"/>
+                    <TextField fx:id="txtIdMascHist" prefWidth="250"/>
+                    <Button text="Buscar" onAction="#onBuscarHistorial" fx:id="btnBuscarHist"/>
+                </HBox>
+
+                <ListView fx:id="listHistorial" prefHeight="400"/>
+            </VBox>
+        </Tab>
+
+        <!-- ========== Consultas ========== -->
+        <Tab text="Consultas">
+            <SplitPane orientation="VERTICAL">
+                <items>
+                    <VBox spacing="10">
+                        <padding>
+                            <Insets top="15" right="15" bottom="15" left="15"/>
+                        </padding>
+
+                        <Label text="Citas por día"/>
+                        <HBox spacing="10">
+                            <DatePicker fx:id="dpCitasDia"/>
+                            <Button text="Buscar" onAction="#onBuscarCitasDia" fx:id="btnBuscarCitasDia"/>
+                        </HBox>
+                        <ListView fx:id="listCitas" prefHeight="220"/>
+                    </VBox>
+
+                    <VBox spacing="10">
+                        <padding>
+                            <Insets top="15" right="15" bottom="15" left="15"/>
+                        </padding>
+
+                        <Label text="Buscar veterinarios por especialidad"/>
+                        <HBox spacing="10">
+                            <ChoiceBox fx:id="cbBuscarEsp"/>
+                            <Button text="Buscar" onAction="#onBuscarVets" fx:id="btnBuscarVets"/>
+                        </HBox>
+                        <ListView fx:id="listVets" prefHeight="220"/>
+                    </VBox>
+                </items>
+            </SplitPane>
+        </Tab>
+    </tabs>
+</TabPane>
